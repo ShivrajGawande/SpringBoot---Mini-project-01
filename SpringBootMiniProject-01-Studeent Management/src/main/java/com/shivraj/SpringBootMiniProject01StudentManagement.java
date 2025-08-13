@@ -9,14 +9,14 @@ import com.shivraj.controller.StudentController;
 import com.shivraj.model.Student;
 
 @SpringBootApplication
-public class SpringBootLabDay06P01StudGradeSystemApplication 
+public class SpringBootMiniProject01StudentManagement
 {
 
 	public static void main(String[] args) 
 	{
 
 		try(ConfigurableApplicationContext ctx = 
-		SpringApplication.run(SpringBootLabDay06P01StudGradeSystemApplication.class, args);
+		SpringApplication.run(SpringBootMiniProject01StudentManagement.class, args);
 				Scanner sc = new Scanner(System.in);)
 		{
 			StudentController controller = ctx.getBean("studControl",StudentController.class);
@@ -52,6 +52,7 @@ public class SpringBootLabDay06P01StudGradeSystemApplication
 					} 
 					catch (Exception e)
 					{
+						
 						System.out.println("Internal Server Problem - Try Again..!");
 					}
 					break;
@@ -65,6 +66,7 @@ public class SpringBootLabDay06P01StudGradeSystemApplication
 					} 
 					catch (Exception e)
 					{
+						
 						System.out.println("Internal Server Problem - Try Again..!");
 					}
 					break;

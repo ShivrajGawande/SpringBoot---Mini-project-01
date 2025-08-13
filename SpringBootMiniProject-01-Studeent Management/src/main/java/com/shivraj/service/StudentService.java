@@ -3,6 +3,7 @@ package com.shivraj.service;
 import java.util.Comparator;
 import java.util.List;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 import com.shivraj.dao.IStudentDAO;
 import com.shivraj.model.Student;
@@ -12,6 +13,7 @@ public class StudentService implements IStudentService
 {
 	//getting DAO class.
 	@Autowired
+	@Qualifier("factory")
 	private IStudentDAO studentDAO;
 	
 	// returning sorted list in descending order (Sorted by marks).

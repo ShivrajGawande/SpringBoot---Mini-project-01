@@ -13,8 +13,8 @@ import org.springframework.stereotype.Repository;
 
 import com.shivraj.model.Student;
 
-@Repository("studDAO")
-public class StudentDAO implements IStudentDAO 
+@Repository("OracleDAO")
+public class StudentOracleDAO implements IStudentDAO 
 {
 	//Queries for DB Operation.
 	private final String GET_ALLSTUD_QUERY = "SELECT ID,NAME,SUBJECT,MARKS FROM STUDENT";
